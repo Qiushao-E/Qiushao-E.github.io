@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 600 318" fill="none" font-family="Arial,sans-serif" font-size="18">
+  <title>FastContext repository exploration</title>
+  <defs>
+    <marker id="arrow" markerWidth="6" markerHeight="6" refX="5" refY="3" orient="auto"><path d="M0 0 6 3 0 6Z" fill="#456297"/></marker>
+  </defs>
+  <rect x="8" y="9" width="584" height="300" rx="16" fill="#f7faff" stroke="#93aeea" stroke-width="2" stroke-dasharray="7 5"/>
+  <g fill="#213e78" text-anchor="middle" font-size="22" font-weight="bold">
+    <text x="300" y="44">FastContext</text>
+  </g>
+  <g stroke="#456297" stroke-width="2.6" marker-end="url(#arrow)">
+    <path d="M166 139H185V88H220"/><path d="M166 160H220"/><path d="M166 181H185V232H220"/>
+    <path d="M378 88H412V139H433"/><path d="M378 160H433"/><path d="M378 232H412V181H433"/>
+  </g>
+  <g stroke-width="2.5">
+    <rect x="29" y="100" width="136" height="120" rx="10" fill="#deebff" stroke="#5b8ad9"/>
+    <rect x="223" y="63" width="154" height="50" rx="8" fill="#fff4da" stroke="#e3ad56"/>
+    <rect x="223" y="135" width="154" height="50" rx="8" fill="#fff4da" stroke="#e3ad56"/>
+    <rect x="223" y="207" width="154" height="50" rx="8" fill="#fff4da" stroke="#e3ad56"/>
+    <rect x="436" y="100" width="136" height="120" rx="10" fill="#d9f5ec" stroke="#52af96"/>
+  </g>
+  <g stroke-width="4" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M75 132H119Q125 132 125 138V163Q125 169 119 169H75Q69 169 69 163V138Q69 132 75 132ZM97 132V121M86 147V153M108 147V153M62 144V157M132 144V157" stroke="#3260af"/>
+    <path d="M486 171V125H511L522 136V171ZM511 125V136H522M496 146H512M496 155H507" stroke="#228368"/>
+  </g>
+  <g text-anchor="middle" fill="#263552" font-weight="bold">
+    <text x="97" y="199">Explorer</text><text x="504" y="199">File : Lines</text>
+  </g>
+  <g text-anchor="middle" fill="#764a1e">
+    <text x="300" y="94">List files</text><text x="300" y="166">Search code</text><text x="300" y="238">Read files</text>
+  </g>
+  <text x="300" y="291" fill="#415b89" text-anchor="middle">Parallel tool calls</text>
+</svg>

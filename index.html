@@ -1,1133 +1,201 @@
-
-
-<!DOCTYPE html>
-<html lang="zh-CN" data-default-color-scheme=auto>
-
-
-
+<!doctype html>
+<html lang="en">
 <head>
-  <meta charset="UTF-8">
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Shaoqiu Zhang · 张少秋</title>
+  <meta name="author" content="Shaoqiu Zhang">
+  <meta name="description" content="Shaoqiu Zhang (张少秋), Shanghai Jiao Tong University. Research on embodied AI, coding agents, and model efficiency.">
+  <link rel="icon" type="image/jpeg" href="/img/avatar.jpg">
+  <link rel="stylesheet" href="/assets/site.css">
 
-  <link rel="apple-touch-icon" sizes="76x76" href="/img/head.jpg">
-  <link rel="icon" href="/img/head.jpg">
-  
-
-  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0, shrink-to-fit=no">
-  <meta http-equiv="x-ua-compatible" content="ie=edge">
-  
-  <meta name="theme-color" content="#2f4154">
-  <meta name="author" content="思源南路世一劈">
-  <meta name="keywords" content="">
-  
-    <meta property="og:type" content="website">
-<meta property="og:title" content="Home">
-<meta property="og:url" content="http://example.com/index.html">
-<meta property="og:site_name" content="Home">
-<meta property="og:locale" content="zh_CN">
-<meta property="article:author" content="思源南路世一劈">
-<meta name="twitter:card" content="summary_large_image">
-  
-  
-  
-  <title>Home</title>
-
-  <link  rel="stylesheet" href="https://lib.baomitu.com/twitter-bootstrap/4.6.1/css/bootstrap.min.css" />
-
-
-
-
-
-<!-- 主题依赖的图标库，不要自行修改 -->
-<!-- Do not modify the link that theme dependent icons -->
-
-<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1749284_5i9bdhy70f8.css">
-
-
-
-<link rel="stylesheet" href="//at.alicdn.com/t/c/font_1736178_k526ubmyhba.css">
-
-
-<link  rel="stylesheet" href="/css/main.css" />
-
-
-  <link id="highlight-css" rel="stylesheet" href="/css/highlight.css" />
-  
-    <link id="highlight-css-dark" rel="stylesheet" href="/css/highlight-dark.css" />
-  
-
-
-
-
-  <script id="fluid-configs">
-    var Fluid = window.Fluid || {};
-    Fluid.ctx = Object.assign({}, Fluid.ctx)
-    var CONFIG = {"hostname":"example.com","root":"/","version":"1.9.8","typing":{"enable":true,"typeSpeed":70,"cursorChar":"_","loop":true,"scope":[]},"anchorjs":{"enable":true,"element":"h1,h2,h3,h4,h5,h6","placement":"left","visible":"hover","icon":""},"progressbar":{"enable":true,"height_px":3,"color":"#29d","options":{"showSpinner":false,"trickleSpeed":100}},"code_language":{"enable":true,"default":"TEXT"},"copy_btn":true,"image_caption":{"enable":true},"image_zoom":{"enable":true,"img_url_replace":["",""]},"toc":{"enable":true,"placement":"right","headingSelector":"h1,h2,h3,h4,h5,h6","collapseDepth":0},"lazyload":{"enable":true,"loading_img":"/img/loading.gif","onlypost":false,"offset_factor":2},"web_analytics":{"enable":true,"follow_dnt":true,"baidu":"3e384ac8b80247a65b488b6040c23850","google":{"measurement_id":null},"tencent":{"sid":null,"cid":null},"leancloud":{"app_id":null,"app_key":null,"server_url":null,"path":"window.location.pathname","ignore_local":false},"umami":{"src":null,"website_id":null,"domains":null,"start_time":"2024-01-01T00:00:00.000Z","token":null,"api_server":null}},"search_path":"/local-search.xml","include_content_in_search":true};
-
-    if (CONFIG.web_analytics.follow_dnt) {
-      var dntVal = navigator.doNotTrack || window.doNotTrack || navigator.msDoNotTrack;
-      Fluid.ctx.dnt = dntVal && (dntVal.startsWith('1') || dntVal.startsWith('yes') || dntVal.startsWith('on'));
-    }
-  </script>
-  <script  src="/js/utils.js" ></script>
-  <script  src="/js/color-schema.js" ></script>
-  
-
-  
-    <!-- Baidu Analytics -->
-    <script async>
-      if (!Fluid.ctx.dnt) {
-        var _hmt = _hmt || [];
-        (function() {
-          var hm = document.createElement("script");
-          hm.src = "https://hm.baidu.com/hm.js?3e384ac8b80247a65b488b6040c23850";
-          var s = document.getElementsByTagName("script")[0];
-          s.parentNode.insertBefore(hm, s);
-        })();
-      }
-    </script>
-  
-
-  
-
-  
-
-  
-
-  
-
-
-
-  
-<meta name="generator" content="Hexo 7.3.0"></head>
-
-
-<body>
-  
-
-  <header>
-    
-
-<div class="header-inner" style="height: 100vh;">
-  <nav id="navbar" class="navbar fixed-top  navbar-expand-lg navbar-dark scrolling-navbar">
-  <div class="container">
-    <a class="navbar-brand" href="/">
-      <strong>41P&#39;s Corner</strong>
-    </a>
-
-    <button id="navbar-toggler-btn" class="navbar-toggler" type="button" data-toggle="collapse"
-            data-target="#navbarSupportedContent"
-            aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
-      <div class="animated-icon"><span></span><span></span><span></span></div>
-    </button>
-
-    <!-- Collapsible content -->
-    <div class="collapse navbar-collapse" id="navbarSupportedContent">
-      <ul class="navbar-nav ml-auto text-center">
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/" target="_self">
-                <i class="iconfont icon-home-fill"></i>
-                <span>首页</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/archives/" target="_self">
-                <i class="iconfont icon-archive-fill"></i>
-                <span>归档</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/categories/" target="_self">
-                <i class="iconfont icon-category-fill"></i>
-                <span>分类</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/tags/" target="_self">
-                <i class="iconfont icon-tags-fill"></i>
-                <span>标签</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/about/" target="_self">
-                <i class="iconfont icon-user-fill"></i>
-                <span>关于</span>
-              </a>
-            </li>
-          
-        
-          
-          
-          
-          
-            <li class="nav-item">
-              <a class="nav-link" href="/links/" target="_self">
-                <i class="iconfont icon-link-fill"></i>
-                <span>友链</span>
-              </a>
-            </li>
-          
-        
-        
-          <li class="nav-item" id="search-btn">
-            <a class="nav-link" target="_self" href="javascript:;" data-toggle="modal" data-target="#modalSearch" aria-label="Search">
-              <i class="iconfont icon-search"></i>
-            </a>
-          </li>
-          
-        
-        
-          <li class="nav-item" id="color-toggle-btn">
-            <a class="nav-link" target="_self" href="javascript:;" aria-label="Color Toggle">
-              <i class="iconfont icon-dark" id="color-toggle-icon"></i>
-            </a>
-          </li>
-        
-      </ul>
+  <script src="/assets/site.js" defer></script>
+</head>
+<body class="home" id="about">
+  <header class="masthead">
+    <div class="wrap">
+      <a class="signature" href="/">Shaoqiu Zhang</a>
+      <nav aria-label="Main">
+        <a href="/#about" aria-current="page"><span class="en">About</span><span class="zh" lang="zh-CN">简介</span></a>
+        <a href="/#publications"><span class="en">Publications</span><span class="zh" lang="zh-CN">论文</span></a>
+        <a href="/#experience"><span class="en">Experience</span><span class="zh" lang="zh-CN">经历</span></a>
+        <a href="/blog/"><span class="en">Blog</span><span class="zh" lang="zh-CN">博客</span></a>
+      </nav>
+      <button type="button" id="language" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#language"></use></svg><span class="en">中文</span><span class="zh" lang="zh-CN">EN</span></button>
     </div>
-  </div>
-</nav>
-
-  
-
-<div id="banner" class="banner" parallax=true
-     style="background: url('/img/furina.jpg') no-repeat center center; background-size: cover;">
-  <div class="full-bg-img">
-    <div class="mask flex-center" style="background-color: rgba(0, 0, 0, 0.3)">
-      <div class="banner-text text-center fade-in-up">
-        <div class="h2">
-          
-            <span id="subtitle" data-typed-text="Welcome to Qiushao&#39;s study corner!"></span>
-          
-        </div>
-
-        
-      </div>
-
-      
-        <div class="scroll-down-bar">
-          <i class="iconfont icon-arrowdown"></i>
-        </div>
-      
-    </div>
-  </div>
-</div>
-
-</div>
-
   </header>
+  <main class="wrap">
+    <section class="profile" aria-labelledby="name">
+      <div>
+        <h1 id="name">Shaoqiu Zhang <span lang="zh-CN">张少秋</span></h1>
+        <p class="en">I’m an undergraduate studying Software Engineering at <a href="https://en.sjtu.edu.cn/">Shanghai Jiao Tong University</a> and a research intern at the <a href="https://maureenzou.github.io/lab.html">IEI Lab</a> at <a href="https://www.tsinghua.edu.cn/en/">Tsinghua University</a>.</p>
+        <p class="zh" lang="zh-CN">我是<a href="https://www.sjtu.edu.cn/">上海交通大学</a>计算机学院软件工程专业的本科生，预计于 2028 年毕业。目前在<a href="https://www.tsinghua.edu.cn/">清华大学</a> <a href="https://maureenzou.github.io/lab.html">IEI Lab</a> 从事研究实习。</p>
+        <p class="en">My research interests include <strong>embodied AI</strong>, <strong>coding agents</strong>, and <strong>model efficiency</strong>. I’m currently exploring how robots can learn to manipulate real objects using differentiable 3D models.</p>
+        <p class="zh" lang="zh-CN">我的研究兴趣包括<strong>具身智能</strong>、<strong>编程智能体</strong>和<strong>模型高效化</strong>。最近，我在探索如何让机器人借助可微三维模型学习操作真实物体。</p>
+        <div class="contact">
+          <a href="mailto:Qiushao418@sjtu.edu.cn"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#mail"></use></svg><span class="en">Email</span><span class="zh" lang="zh-CN">邮箱</span></a>
+          <a href="https://scholar.google.com/citations?user=JKMMTQQAAAAJ&amp;hl=zh-CN" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#scholar"></use></svg>Google Scholar</a>
+          <a href="https://github.com/Qiushao-E" target="_blank" rel="noopener"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#github"></use></svg>GitHub</a>
+        </div>
+      </div>
+      <div class="avatar"><img src="/img/avatar.jpg" width="1248" height="1280" alt="Illustrated avatar"></div>
+    </section>
 
-  <main>
-    
-      <div class="container nopadding-x-md">
-        <div id="board"
-          style="margin-top: 0">
-          
-          <div class="container">
-            <div class="row">
-              <div class="col-12 col-md-10 m-auto">
-                
-
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/03/09/ReactP3/" target="_self">
-          Primary React (3)
+    <section id="publications">
+      <div class="section-title">
+        <h2><span class="en">Publications</span><span class="zh" lang="zh-CN">研究论文</span></h2>
+        <div class="filters" role="group" aria-label="Filter publications" hidden>
+          <button data-filter="all" aria-pressed="true"><span class="en">All</span><span class="zh" lang="zh-CN">全部</span></button>
+          <button data-filter="embodied" aria-pressed="false"><span class="en">Embodied AI</span><span class="zh" lang="zh-CN">具身智能</span></button>
+          <button data-filter="agents" aria-pressed="false"><span class="en">Coding Agents</span><span class="zh" lang="zh-CN">编程智能体</span></button>
+          <button data-filter="efficiency" aria-pressed="false"><span class="en">Model Efficiency</span><span class="zh" lang="zh-CN">模型高效化</span></button>
+        </div>
+      </div>
+      <p class="authorship-note">
+        <span class="co-first-key"><span class="en">Co-first authors</span><span class="zh" lang="zh-CN">共同第一作者</span></span>
+        <span class="corresponding-key"><span class="en">Corresponding author</span><span class="zh" lang="zh-CN">通讯作者</span></span>
+      </p>
+      <article class="paper" data-topic="embodied">
+        <a class="figure" href="https://arxiv.org/abs/2605.18743" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/worldstring.webp" alt="WorldString neural objects and gradient-based dexterous grasp optimization" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/03/09/ReactP3/" target="_self">
         <div>
-          React 基础笔记第三部分
+          <h3><a href="https://arxiv.org/abs/2605.18743" target="_blank" rel="noopener">WorldString: Differentiable Neural Objects from Geometry to Action</a></h3>
+          <p class="authors"><strong class="co-first">Shaoqiu Zhang</strong>, <span class="co-first">Kunqi Xu</span>, <span class="co-first">Jingchen Nie</span>, Tianshu Tang, Jiaxin Wu, Sirui Li, Guangqi Jiang, Isabella Liu, Jianglong Ye, Sifei Liu, Ziwei Liu, <span class="co-first corresponding">Xueyan Zou</span></p>
+          <div class="meta">
+            <span class="venue preprint">Preprint 2026</span>
+            <a href="https://arxiv.org/abs/2605.18743" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <a href="https://ieilab.github.io/neural-object/" target="_blank" rel="noopener"><span class="en">Project Page</span><span class="zh" lang="zh-CN">项目主页</span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-03-09 16:06" pubdate>
-              2025-03-09
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/Courses/" class="category-chain-item">Courses</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/" class="category-chain-item">Web</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/React/" class="category-chain-item">React</a>
-  
-  
-
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/React/">#React</a>
-            
-              <a href="/tags/Web/">#Web</a>
-            
-              <a href="/tags/TypeScript/">#TypeScript</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/03/05/ReactP2/" target="_self">
-          Primary React (2)
+      </article>
+      <article class="paper" data-topic="agents">
+        <a class="figure" href="https://arxiv.org/abs/2606.07297" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/swe-explore.webp" alt="SWE-Explore benchmark construction and validation" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/03/05/ReactP2/" target="_self">
         <div>
-          React 基础笔记第二部分
+          <h3><a href="https://arxiv.org/abs/2606.07297" target="_blank" rel="noopener">SWE-Explore: Benchmarking How Coding Agents Explore Repositories</a></h3>
+          <p class="authors"><strong class="co-first">Shaoqiu Zhang</strong>, <span class="co-first">Yuhang Wang</span>, <span class="co-first">Jialiang Liang</span>, Yuling Shi, Wenhao Zeng, Maoquan Wang, Shilin He, Ningyuan Xu, Siyu Ye, Kai Cai, <span class="corresponding">Xiaodong Gu</span></p>
+          <div class="meta">
+            <span class="venue preprint">Preprint 2026</span>
+            <a href="https://arxiv.org/abs/2606.07297" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-03-05 16:03" pubdate>
-              2025-03-05
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/Courses/" class="category-chain-item">Courses</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/" class="category-chain-item">Web</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/React/" class="category-chain-item">React</a>
-  
-  
-
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/React/">#React</a>
-            
-              <a href="/tags/Web/">#Web</a>
-            
-              <a href="/tags/TypeScript/">#TypeScript</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/03/01/ReactP1/" target="_self">
-          Primary React (1)
+      </article>
+      <article class="paper" data-topic="agents">
+        <a class="figure" href="https://arxiv.org/abs/2606.14066v3" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/fastcontext.svg" alt="FastContext parallel repository exploration, schematic" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/03/01/ReactP1/" target="_self">
         <div>
-          React 基础笔记第一部分
+          <h3><a href="https://arxiv.org/abs/2606.14066v3" target="_blank" rel="noopener">FastContext: Training Efficient Repository Explorer for Coding Agents</a></h3>
+          <p class="authors"><strong class="co-first">Shaoqiu Zhang</strong>, <span class="co-first">Maoquan Wang</span>, <span class="co-first">Yuling Shi</span>, Yuhang Wang, Xiaodong Gu, Yongqiang Yao, Tori Gong, Sheng Chen, Rao Fu, Anisha Agarwal, Spandan Grag, Gabriel Ryan, Colin Merkel, Yufan Huang, <span class="corresponding">Shengyu Fu</span></p>
+          <div class="meta">
+            <span class="venue">EMNLP 2026 Findings</span>
+            <a href="https://arxiv.org/abs/2606.14066v3" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+            <template class="bibtex">@misc{zhang2026fastcontexttrainingefficientrepository,
+      title={FastContext: Training Efficient Repository Explorer for Coding Agents},
+      author={Shaoqiu Zhang and Maoquan Wang and Yuling Shi and Yuhang Wang and Xiaodong Gu and Yongqiang Yao and Tori Gong and Sheng Chen and Rao Fu and Anisha Agarwal and Spandan Grag and Gabriel Ryan and Colin Merkel and Yufan Huang and Shengyu Fu},
+      year={2026},
+      eprint={2606.14066},
+      archivePrefix={arXiv},
+      primaryClass={cs.SE},
+      url={https://arxiv.org/abs/2606.14066},
+}</template>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-03-01 15:53" pubdate>
-              2025-03-01
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/Courses/" class="category-chain-item">Courses</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/" class="category-chain-item">Web</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/Courses/Web/React/" class="category-chain-item">React</a>
-  
-  
-
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/React/">#React</a>
-            
-              <a href="/tags/Web/">#Web</a>
-            
-              <a href="/tags/TypeScript/">#TypeScript</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/28/IPC/" target="_self">
-          进程间通信 (IPC)
+      </article>
+      <article class="paper" data-topic="agents">
+        <a class="figure" href="https://arxiv.org/abs/2607.18213" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/swe-pruner-pro.webp" alt="SWE-Pruner Pro agent trajectory and pruning head" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/28/IPC/" target="_self">
         <div>
-          ChCore 源码解析之进程间通信 (IPC)
+          <h3><a href="https://arxiv.org/abs/2607.18213" target="_blank" rel="noopener">SWE-Pruner Pro: The Coder LLM Already Knows What to Prune</a></h3>
+          <p class="authors"><span class="co-first">Yuhang Wang</span>, <span class="co-first">Yuling Shi</span>, <strong>Shaoqiu Zhang</strong>, Jialiang Liang, Shilin He, Siyu Ye, Yuting Chen, Kai Cai, <span class="corresponding">Xiaodong Gu</span></p>
+          <div class="meta">
+            <span class="venue">EACL 2027 Findings</span>
+            <a href="https://arxiv.org/abs/2607.18213" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-28 22:25" pubdate>
-              2025-02-28
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E5%A4%9A%E6%A0%B8%E4%B8%8E-IPC/" class="category-chain-item">多核与 IPC</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/26/mulkersche/" target="_self">
-          多核调度
+      </article>
+      <article class="paper" data-topic="efficiency">
+        <a class="figure" href="https://arxiv.org/abs/2602.09883" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/adatsq.webp" alt="AdaTSQ timestep allocation and calibration" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/26/mulkersche/" target="_self">
         <div>
-          ChCore 源码解析之多核调度
+          <h3><a href="https://arxiv.org/abs/2602.09883" target="_blank" rel="noopener">AdaTSQ: Pushing the Pareto Frontier of Diffusion Transformers via Temporal-Sensitivity Quantization</a></h3>
+          <p class="authors"><strong class="co-first">Shaoqiu Zhang</strong>, <span class="co-first">Zizhong Ding</span>, Kaicheng Yang, Junyi Wu, Xianglong Yan, Xi Li, Bingnan Duan, Jianping Fang, <span class="corresponding">Yulun Zhang</span></p>
+          <div class="meta">
+            <span class="venue preprint">Preprint 2026</span>
+            <a href="https://arxiv.org/abs/2602.09883" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-26 22:23" pubdate>
-              2025-02-26
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E5%A4%9A%E6%A0%B8%E4%B8%8EIPC/" class="category-chain-item">多核与IPC</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/26/mulkersup/" target="_self">
-          多核支持
+      </article>
+      <article class="paper" data-topic="efficiency">
+        <a class="figure" href="https://arxiv.org/abs/2602.02546" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/d2quant.webp" alt="D²Quant dual-scale quantizer and deviation-aware correction" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/26/mulkersup/" target="_self">
         <div>
-          ChCore 源码解析之多核支持
+          <h3><a href="https://arxiv.org/abs/2602.02546" target="_blank" rel="noopener">D²Quant: Accurate Low-bit Post-Training Weight Quantization for LLMs</a></h3>
+          <p class="authors">Xianglong Yan, ChengZhu Bao, Zhiteng Li, Tianao Zhang, <strong>Shaoqiu Zhang</strong>, Ruobing Xie, Samm Sun, <span class="corresponding">Yulun Zhang</span></p>
+          <div class="meta">
+            <span class="venue">NeurIPS 2026 Poster</span>
+            <a href="https://arxiv.org/abs/2602.02546" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
+          </div>
         </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-26 22:21" pubdate>
-              2025-02-26
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E5%A4%9A%E6%A0%B8%E4%B8%8EIPC/" class="category-chain-item">多核与IPC</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/24/syscall/" target="_self">
-          系统调用
+      </article>
+      <article class="paper" data-topic="efficiency">
+        <a class="figure" href="https://arxiv.org/abs/2605.18165" target="_blank" rel="noopener" tabindex="-1">
+          <img src="/assets/papers/elastic-dllm.webp" alt="Elastic-dLLM position-preserving compression and context augmentation" loading="lazy">
         </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/24/syscall/" target="_self">
         <div>
-          ChCore 源码解析之系统调用
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-24 22:12" pubdate>
-              2025-02-24
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E8%BF%9B%E7%A8%8B%C2%B7%E7%BA%BF%E7%A8%8B%C2%B7%E5%BC%82%E5%B8%B8/" class="category-chain-item">进程·线程·异常</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/22/irqManage/" target="_self">
-          异常管理
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/22/irqManage/" target="_self">
-        <div>
-          ChCore 源码解析之异常管理
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-22 22:08" pubdate>
-              2025-02-22
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E8%BF%9B%E7%A8%8B%C2%B7%E7%BA%BF%E7%A8%8B%C2%B7%E5%BC%82%E5%B8%B8/" class="category-chain-item">进程·线程·异常</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/20/threadManage/" target="_self">
-          进程/线程管理
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/20/threadManage/" target="_self">
-        <div>
-          ChCore 源码解析之进程/线程管理
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-20 22:03" pubdate>
-              2025-02-20
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E8%BF%9B%E7%A8%8B%C2%B7%E7%BA%BF%E7%A8%8B%C2%B7%E5%BC%82%E5%B8%B8/" class="category-chain-item">进程·线程·异常</a>
-  
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-  <div class="row mx-auto index-card">
-    
-    
-    <article class="col-12 col-md-12 mx-auto index-info">
-      <h2 class="index-header">
-        
-        <a href="/2025/02/19/pgfault/" target="_self">
-          缺页管理
-        </a>
-      </h2>
-
-      
-      <a class="index-excerpt index-excerpt__noimg" href="/2025/02/19/pgfault/" target="_self">
-        <div>
-          ChCore 源码解析之缺页管理
-        </div>
-      </a>
-
-      <div class="index-btm post-metas">
-        
-          <div class="post-meta mr-3">
-            <i class="iconfont icon-date"></i>
-            <time datetime="2025-02-19 16:50" pubdate>
-              2025-02-19
-            </time>
-          </div>
-        
-        
-          <div class="post-meta mr-3 d-flex align-items-center">
-            <i class="iconfont icon-category"></i>
-            
-
-<span class="category-chains">
-  
-  
-    
-      <span class="category-chain">
-        
-  <a href="/categories/ChCore/" class="category-chain-item">ChCore</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86/" class="category-chain-item">内存管理</a>
-  
-  
-    <span>></span>
-    
-  <a href="/categories/ChCore/%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86/%E8%99%9A%E6%8B%9F%E5%86%85%E5%AD%98%E7%AE%A1%E7%90%86/" class="category-chain-item">虚拟内存管理</a>
-  
-  
-
-  
-
-  
-
-      </span>
-    
-  
-</span>
-
-          </div>
-        
-        
-          <div class="post-meta">
-            <i class="iconfont icon-tags"></i>
-            
-              <a href="/tags/OS/">#OS</a>
-            
-              <a href="/tags/ChCore/">#ChCore</a>
-            
-              <a href="/tags/%E6%BA%90%E7%A0%81%E8%A7%A3%E6%9E%90/">#源码解析</a>
-            
-          </div>
-        
-      </div>
-    </article>
-  </div>
-
-
-
-  <nav aria-label="navigation">
-    <span class="pagination" id="pagination">
-      <span class="page-number current">1</span><a class="page-number" href="/page/2/#board">2</a><a class="page-number" href="/page/3/#board">3</a><a class="extend next" rel="next" href="/page/2/#board"><i class="iconfont icon-arrowright"></i></a>
-    </span>
-  </nav>
-
-
-
-              </div>
-            </div>
+          <h3><a href="https://arxiv.org/abs/2605.18165" target="_blank" rel="noopener">Elastic-dLLM: Position Preserving Context Compression and Augmentation of Diffusion LLMs</a></h3>
+          <p class="authors">Junyi Wu, Tianchen Zhao, <strong>Shaoqiu Zhang</strong>, Linfeng Zhang, Guohao Dai, <span class="corresponding">Yu Wang</span></p>
+          <div class="meta">
+            <span class="venue preprint">Preprint 2026</span>
+            <a href="https://arxiv.org/abs/2605.18165" target="_blank" rel="noopener">arXiv <svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#external"></use></svg></a>
+            <button type="button" class="cite" hidden><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#quote"></use></svg>BibTeX</button>
           </div>
         </div>
-      </div>
-    
+      </article>
+    </section>
 
-    
-      <a id="scroll-top-button" aria-label="TOP" href="#" role="button">
-        <i class="iconfont icon-arrowup" aria-hidden="true"></i>
-      </a>
-    
-
-    
-      <div class="modal fade" id="modalSearch" tabindex="-1" role="dialog" aria-labelledby="ModalLabel"
-     aria-hidden="true">
-  <div class="modal-dialog modal-dialog-scrollable modal-lg" role="document">
-    <div class="modal-content">
-      <div class="modal-header text-center">
-        <h4 class="modal-title w-100 font-weight-bold">搜索</h4>
-        <button type="button" id="local-search-close" class="close" data-dismiss="modal" aria-label="Close">
-          <span aria-hidden="true">&times;</span>
-        </button>
-      </div>
-      <div class="modal-body mx-3">
-        <div class="md-form mb-5">
-          <input type="text" id="local-search-input" class="form-control validate">
-          <label data-error="x" data-success="v" for="local-search-input">关键词</label>
-        </div>
-        <div class="list-group" id="local-search-result"></div>
-      </div>
-    </div>
-  </div>
-</div>
-
-    
-
-    
+    <section id="experience">
+      <h2><span class="en">Research Experience</span><span class="zh" lang="zh-CN">科研经历</span></h2>
+      <article class="job">
+        <div><h3><span class="en">Tsinghua University</span><span class="zh" lang="zh-CN">清华大学</span></h3><span><span class="en">Research Intern · <a href="https://maureenzou.github.io/lab.html">IEI Lab</a></span><span class="zh" lang="zh-CN">研究实习生 · <a href="https://maureenzou.github.io/lab.html">IEI Lab</a></span></span></div>
+        <time><span class="en">Sep 2026 – Present</span><span class="zh" lang="zh-CN">2026.09 至今</span></time>
+        <p><span class="en">I build differentiable 3D object models to train robotic grasping policies in simulation and test them on real hardware.</span><span class="zh" lang="zh-CN">研究可微三维物体表征，在仿真中训练灵巧手抓取策略，并在真实机器人上验证。</span></p>
+      </article>
+      <article class="job">
+        <div><h3><span class="en">Microsoft Research</span><span class="zh" lang="zh-CN">微软研究院</span></h3><span><span class="en">Research Intern · CoreAI</span><span class="zh" lang="zh-CN">研究实习生 · CoreAI</span></span></div>
+        <time><span class="en">Mar – Aug 2026</span><span class="zh" lang="zh-CN">2026.03 – 2026.08</span></time>
+        <p><span class="en">I worked on repository exploration for coding agents and studied how agents handle concurrent changes to the same codebase.</span><span class="zh" lang="zh-CN">研究编程智能体如何探索代码库，以及多个智能体在同一代码库中并行开发时如何协作。</span></p>
+      </article>
+      <article class="job">
+        <div><h3><span class="en">Meituan</span><span class="zh" lang="zh-CN">美团</span></h3><span><span class="en">Research Intern · Audio &amp; Video Algorithms</span><span class="zh" lang="zh-CN">研究实习生 · 音视频算法组</span></span></div>
+        <time><span class="en">Sep 2025 – Jan 2026</span><span class="zh" lang="zh-CN">2025.09 – 2026.01</span></time>
+        <p><span class="en">I studied low-bit quantization for diffusion transformers, adapting activation precision to each denoising step.</span><span class="zh" lang="zh-CN">研究扩散 Transformer 的低比特量化，根据不同去噪时间步的敏感度动态分配激活位宽。</span></p>
+      </article>
+      <h2><span class="en">Education</span><span class="zh" lang="zh-CN">教育背景</span></h2>
+      <article class="job">
+        <div><h3><span class="en">Shanghai Jiao Tong University</span><span class="zh" lang="zh-CN">上海交通大学</span></h3><span class="en">B.Eng. in Software Engineering</span><span class="zh" lang="zh-CN">计算机学院 · 软件工程本科</span></div>
+        <time><span class="en">Sep 2024 – Jun 2028 (expected)</span><span class="zh" lang="zh-CN">2024.09 – 2028.06（预计）</span></time>
+        <p><span class="en">Two-time recipient of the National Scholarship.</span><span class="zh" lang="zh-CN">两次获得国家奖学金。</span></p>
+      </article>
+    </section>
+    <dialog aria-labelledby="bib-title">
+      <div class="section-title"><h3 id="bib-title">BibTeX</h3><button class="close" aria-label="Close"><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#close"></use></svg></button></div>
+      <pre></pre>
+      <button class="copy"><span class="en">Copy citation</span><span class="zh" lang="zh-CN">复制引用</span></button>
+      <span role="status"></span>
+    </dialog>
   </main>
-
-  <footer>
-    <div class="footer-inner">
-  
-    <div class="footer-content">
-       <a href="https://hexo.io" target="_blank" rel="nofollow noopener"><span>Hexo</span></a> <i class="iconfont icon-love"></i> <a href="https://github.com/fluid-dev/hexo-theme-fluid" target="_blank" rel="nofollow noopener"><span>Fluid</span></a> 
-    </div>
-  
-  
-  
-</div>
-
-  </footer>
-
-  <!-- Scripts -->
-  
-  <script  src="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.js" ></script>
-  <link  rel="stylesheet" href="https://lib.baomitu.com/nprogress/0.2.0/nprogress.min.css" />
-
-  <script>
-    NProgress.configure({"showSpinner":false,"trickleSpeed":100})
-    NProgress.start()
-    window.addEventListener('load', function() {
-      NProgress.done();
-    })
-  </script>
-
-
-<script  src="https://lib.baomitu.com/jquery/3.6.4/jquery.min.js" ></script>
-<script  src="https://lib.baomitu.com/twitter-bootstrap/4.6.1/js/bootstrap.min.js" ></script>
-<script  src="/js/events.js" ></script>
-<script  src="/js/plugins.js" ></script>
-
-
-  <script  src="https://lib.baomitu.com/typed.js/2.0.12/typed.min.js" ></script>
-  <script>
-    (function (window, document) {
-      var typing = Fluid.plugins.typing;
-      var subtitle = document.getElementById('subtitle');
-      if (!subtitle || !typing) {
-        return;
-      }
-      var text = subtitle.getAttribute('data-typed-text');
-      
-        typing(text);
-      
-    })(window, document);
-  </script>
-
-
-
-
-  
-    <script  src="/js/img-lazyload.js" ></script>
-  
-
-
-
-
-  <script  src="/js/local-search.js" ></script>
-
-
-
-
-
-<!-- 主题的启动项，将它保持在最底部 -->
-<!-- the boot of the theme, keep it at the bottom -->
-<script  src="/js/boot.js" ></script>
-
-
-  
-
-  <noscript>
-    <div class="noscript-warning">博客在允许 JavaScript 运行的环境下浏览效果更佳</div>
-  </noscript>
+  <footer class="wrap"><span>© Shaoqiu Zhang</span><a href="#about"><span class="en">Back to top</span><span class="zh" lang="zh-CN">返回顶部</span><svg class="icon" aria-hidden="true"><use href="/assets/icons.svg#up"></use></svg></a></footer>
 </body>
 </html>
