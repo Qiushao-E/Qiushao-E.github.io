@@ -81,10 +81,17 @@ a.figure:hover { border-color:var(--blue) }
 .co-first.corresponding::after { content:"*†" }
 .authorship-note>span::before { margin-right:4px }
 .meta { gap:10px 19px; font-size:14px; font-weight:550; flex-wrap:wrap }
-.venue { background:var(--light); color:#1659ac; border-radius:5px; padding:3px 9px; font-size:13px; font-weight:600 }
-.preprint { background:#f0f3f7; color:#515e70 }
+.venue { background:#f1f2f4; color:#535965; border-radius:5px; padding:3px 9px; font-size:13px; font-weight:600 }
+.venue.iclr { background:#e5f0ff; color:#1755a6 }
+.venue.corl { background:#def5ee; color:#096650 }
+.venue.emnlp { background:#fff0d9; color:#914709 }
+.venue.eacl { background:#fce7ee; color:#9b3155 }
+.venue.neurips { background:#efe8ff; color:#633e9d }
 .meta a,.meta button { gap:4px }
 .meta a .icon { width:14px; stroke-width:2.3 }
+.meta.workshops { gap:7px 10px; margin-bottom:10px }
+.workshop-name { white-space:nowrap }
+.workshops .icon { flex-shrink:0 }
 #publications { padding-bottom:12px }
 .job { display:grid; grid-template-columns:auto auto; gap:9px 24px; padding:22px 0 }
 .job time { text-align:right; color:var(--muted); font-size:14px; font-variant-numeric:tabular-nums }
