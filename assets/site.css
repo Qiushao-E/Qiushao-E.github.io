@@ -69,7 +69,7 @@ main { min-height:65vh }
 .paper+.paper,.job+.job { border-top:1px solid var(--line) }
 .figure { display:block; background:white; border:1px solid #d9e0e9; border-radius:9px; padding:9px; transition:border-color .2s }
 .figure img { display:block; width:100%; aspect-ratio:1.79; object-fit:contain }
-.figure:hover { border-color:var(--blue) }
+a.figure:hover { border-color:var(--blue) }
 .authors { font-size:14.5px; line-height:1.66; margin:8px 0 13px; color:var(--muted) }
 .authors strong { font-weight:650; white-space:nowrap }
 .authorship-note { display:flex; flex-wrap:wrap; gap:4px 18px; margin:8px 0 0; color:var(--muted); font-size:13px }
